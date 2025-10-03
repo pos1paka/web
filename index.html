@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Лабораторна робота №1</title>
+    </head>
+    <body>
+        
+        <h1>ВАРІАНТ 0</h1>
+        <h2>Оформлений текст</h2>
+        <p>Основна <b>тригонометрична тотожність:</b><br>
+        <i>cos</i><sup>2</sup><b>&alpha;</b> + <i>sin</i><sup>2</sup><b>&alpha;</b> = 1<br>
+        Приклад суворої нерівності: &alpha;&lt;&beta;.<br>
+        Нестрога нерівність &alpha;&le;&beta; означає, що<br>або &alpha;&lt;&beta;, або &alpha;=&beta;.</p>
+        <h2>Список</h2>
+        <ol>
+            <li>
+                <p>Питання 1</p>
+                <ol type="a">
+                    <li>Відповідь 1</li>
+                    <li>Відповідь 2</li>
+                    <li>Відповідь 3</li>
+                    <li>Відповідь 4</li>
+                </ol>
+            </li>
+            <li>
+                <p>Питання 2</p>
+                <ol type="a">
+                    <li>Відповідь 5</li>
+                    <li>Відповідь 6</li>
+                    <li>Відповідь 7</li>
+                    <li>Відповідь 8</li>
+                </ol>
+            </li>
+        </ol>
+        <h2>Таблиця</h2>
+        <table border="1" cellpadding="3" cellspacing="0">
+    <tr>
+        <th rowspan="2">Студент</th>
+        <th colspan="3">Предмети</th>
+    </tr>
+    <tr>
+        <th>Фізичне виховання</th>
+        <th>Веб-розробка</th>
+        <th>Крос-платформенне програмування</th>
+    </tr>
+    <tr>
+        <td>Валерій</td>
+        <td>98</td>
+        <td>96</td>
+        <td>80</td>
+    </tr>
+    <tr>
+        <td>Павло</td>
+        <td>78</td>
+        <td>97</td>
+        <td>60</td>
+    </tr>
+    <tr>
+        <td>Олексій</td>
+        <td>100</td>
+        <td>91</td>
+        <td>89</td>
+    </tr>
+</table>
+        <h2>Форма с керуючими елементами</h2>
+        <form onsubmit="alert('Відправлено!')">
+            <p>Стать</p>
+            <input type="radio" id="male" name="sex" value="male" required>
+            <label for="male">Чоловіча</label>
+            <br>
+            <input type="radio" id="female" name="sex" value="female">
+            <label for="female">Жіноча</label>
+            <br><br>
+            <p>Вік</p>
+            <input type="number" id="age" name="age" min="13" max="100" placeholder="13-100" required>
+            <br><br>
+            <label for="username">Псевдонім</label>
+            <br>
+            <input type="text" id="username" name="username" placeholder="Введіть псевдонім" required>
+            <br><br>
+
+            <label for="email">E-mail</label>
+            <br>
+            <input type="email" id="email" name="email" placeholder="Введіть E-mail" required>
+            <br><br>
+            <label for="password">Password</label>
+            <br>
+            <input type="password" id="password" name="password" placeholder="********" required>
+            <br><br>
+            <p>Personality</p>
+             <select name="Personality type" required>
+             <option value="" disabled selected>-- Виберіть тип особистості --</option>
+            <optgroup label="Aggressive">
+                <option value="Irritable">Дратівливий</option>
+                <option value="Angry">Злий</option>
+            </optgroup>
+            <optgroup label="Passive">
+                <option value="Sad">Сумний</option>
+                <option value="Calm">Спокійний</option>
+            </optgroup>
+            </select>
+            <br><br>
+            <input type="submit" value="Відправити">
+             
+        </form>
+        <h2>Посилання та зображення</h2>
+        <a href="https://nure.ua/" target="_blank">
+            <img src="https://ysc.nure.ua/wp-content/uploads/2023/05/Logo_nure.png" alt="KHNURE logo" width="400" height="400">
+        </a>
+    </body>
+</html>
